@@ -1,0 +1,77 @@
+.navbar {
+    background: #414141;
+    padding: 1.5rem 0;
+    margin-bottom: 0;
+}
+
+.navbar-toggler.ml-auto {
+    margin-right: 10px;
+}
+
+.logo {
+    width: 230px;
+    height: 130px;
+}
+
+.jumbotron {
+    background-color: #f7f7f7;
+    padding: 2.5rem 1.5rem;
+    margin-top: 0;
+}
+
+.jumbotron h1 {
+    margin-top: 2rem; 
+}
+
+.jumbotron a.btn {
+    margin-bottom: 2rem; 
+}
+
+h1.display-4 {
+    font-weight: 400;
+}
+
+.col-md-4 .jumbotron p:first-of-type {
+    margin-top: 3rem;
+  }
+
+.col-md-4 .jumbotron p:last-of-type {
+    margin-bottom: 3rem;
+}
+
+.custom-img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+.btn-outline-secondary {
+    border-color: #696969;
+    color: #696969;
+}
+
+
+.carousel-img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #696969;
+    color: white;
+}
+
+.footer-section {
+    border: 2px solid #ffd900;
+    color: #333;
+    padding: 10px;
+}
+a {
+    color: #300101;
+}
+
+a:hover,
+a:focus {
+    color: #ffd900; /* или любой другой оттенок серого */
+    text-decoration: none; /* если хочешь убрать подчеркивание */
+}
